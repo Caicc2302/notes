@@ -1,2 +1,14 @@
-**数逐个字母再容斥**
-<img width="425" height="336" alt="image" src="https://github.com/user-attachments/assets/0b42b78b-13ec-4d7f-b140-8c4a5fba8278" />
+**计数逐个字母再容斥**
+
+单词覆盖还原
+
+**矩阵快速幂**
+
+斐波那契数列
+最终Fn的结果为矩阵的左上角位
+单位矩阵[[1, 0], [0, 1]]  （F1）
+[[1,1],[1,0]] （F2),并用于数列递推
+
+A <sup>n-1</sup> =（Fn   Fn-1 
+
+Fn-1 Fn-2)
