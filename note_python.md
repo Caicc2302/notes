@@ -15,3 +15,7 @@
 A <sup>n-1</sup> =（Fn   Fn-1 
 
 Fn-1 Fn-2)
+
+**广义斐波那契**
+（p q  *(an    an-1
+ 1 0)    an-1  an-2)
