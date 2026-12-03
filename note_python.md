@@ -26,3 +26,12 @@ Fn-1 Fn-2)
 
 <img width="212" height="62" alt="image" src="https://github.com/user-attachments/assets/355fce9f-f1e6-48c8-b237-2fde652821c1" />
 
+<img width="221" height="66" alt="image" src="https://github.com/user-attachments/assets/125716b1-b50e-4046-b5f1-54831ce1c687" />
+
+1. 找递推关系
+2. 明确计算到下一步需要用到的变量，放进同一个向量
+3. 整理递推式为前一步递推的线性组合，提取系数
+4. 排列系数
+
+
+
