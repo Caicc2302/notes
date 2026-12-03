@@ -18,10 +18,9 @@ Fn-1 Fn-2)
 
 **广义斐波那契**
 
+ <img width="82" height="34" alt="image" src="https://github.com/user-attachments/assets/47f657c7-de2f-4c7b-8622-a40efd50ba49" />
+<img width="122" height="36" alt="image" src="https://github.com/user-attachments/assets/7ff3f0b2-953d-4d1b-90ba-bcc4c387199a" /> 
 
-( p  q  *(an    an-1
-
-  1 0)    an-1  an-2)
 
 **HNOI2011_数学作业**
 
