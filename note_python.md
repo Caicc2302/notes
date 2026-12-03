@@ -23,4 +23,7 @@ Fn-1 Fn-2)
 
   1 0)    an-1  an-2)
 
- 
+**HNOI2011_数学作业**
+
+<img width="212" height="62" alt="image" src="https://github.com/user-attachments/assets/355fce9f-f1e6-48c8-b237-2fde652821c1" />
+
