@@ -53,7 +53,7 @@ ans=a*pow(b,p-2,p)%p
 
 S(n,k)=k*S(n-1,k)+S(n-1,k-1)
 
-<img width="140" height="51" alt="image" src="https://github.com/user-attachments/assets/2591dfdc-f325-4315-8350-e8f0348a7cc2" />   <img width="191" height="50" alt="image" src="https://github.com/user-attachments/assets/a188670e-3856-4b81-a4f1-5bdefd2b81ca" />
+<img width="140" height="51" alt="image" src="https://github.com/user-attachments/assets/2591dfdc-f325-4315-8350-e8f0348a7cc2" />     <img width="191" height="50" alt="image" src="https://github.com/user-attachments/assets/a188670e-3856-4b81-a4f1-5bdefd2b81ca" />   第二类斯特林数的累加为系数，E(ax)=aE(x)
 
 
 k：原来X的幂次。
