@@ -53,4 +53,9 @@ ans=a*pow(b,p-2,p)%p
 
 S(n,k)=k*S(n-1,k)+S(n-1,k-1)
 
+<img width="140" height="51" alt="image" src="https://github.com/user-attachments/assets/2591dfdc-f325-4315-8350-e8f0348a7cc2" />   <img width="191" height="50" alt="image" src="https://github.com/user-attachments/assets/a188670e-3856-4b81-a4f1-5bdefd2b81ca" />
 
+
+k：原来X的幂次。
+
+j：转换后下降阶乘中因子的个数，也就是下降阶乘的阶数。
