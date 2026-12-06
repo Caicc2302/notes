@@ -37,10 +37,20 @@ Fn-1 Fn-2)
 
 访问统计结果时，定义b[i][j]为0~i行与0~j列内，k的倍数
 
+二维前缀和
 b[i][j]= v + b[i-1][j] + b[i][j-1] - b[i-1][j-1]  递推公式，容斥
   c[i][j]=0，v=1
   c[i][j]>0，v=0
 
+**分数取余**
+<img width="174" height="33" alt="image" src="https://github.com/user-attachments/assets/2ed0a7da-40af-4d88-88fc-803cb582aec4" />
+ans=a*pow(b,p-2,p)%p
 
+**第二类斯特林数**
+把n个不同的元素，划分成k个非空、互不重叠的集合，有多少种划分方法。
+
+递推公式：
+
+S(n,k)=k*S(n-1,k)+S(n-1,k-1)
 
 
