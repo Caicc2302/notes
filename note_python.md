@@ -71,3 +71,17 @@ f[s]−card(A)−card(B)−card(C)−card(D)
 −card(A∩B∩C)−card(A∩B∩D)−card(A∩C∩D)−card(B∩C∩D)
 
 +card(A∩B∩C∩D)
+
+**完全背包求方案数**
+
+dp[j]表示已经遍历过的面值求总金额为j的方案数，初值为0
+
+dp[j]=dp[j]+dp[j-w]
+
+**完全背包求最大重量**
+
+dp[j]=\max(dp[j],dp[j-w]+v)
+
+- dp[j]：不拿当前物品。
+- dp[j-w]+v：拿一个当前物品。
+- max()：选择价值更大的方案。
