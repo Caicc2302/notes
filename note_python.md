@@ -95,11 +95,15 @@ dp[j]=\max(dp[j],dp[j-w]+v)
 - dp[j-w]+v：拿一个当前物品。
 - max()：选择价值更大的方案。
 
+**乘法逆元**
+
+https://www.luogu.com.cn/problem/solution/P3811
+
 <img width="145" height="20" alt="image" src="https://github.com/user-attachments/assets/bdac55c3-a29f-4148-b2e1-f2e3f3040cd1" />
 
 a模p的乘法逆元定义为：找到一个数x，使得a乘以x后，除以p的余数是 1
 
-x为a在模p意义下的乘法逆元
+x为a在模p意义下的乘法逆元  （mod p)表示在模p意义下
 
 可以与倒数关联。3*1/3=1，互为倒数
 
@@ -107,12 +111,15 @@ x为a在模p意义下的乘法逆元
 
 **费马小定理**
 
-若p为素数，a为正整数，且a、p互质。 则有a<sup>p−1</sup>≡1(mod p)。
+若p为素数，a为正整数，且a、p互质（不一定都为素数）。 则有a<sup>p−1</sup>≡1(mod p)。
 
 放入原式，就可以得到：
 
 a∗x≡1(mod p)
+
 a∗x≡a<sup>p−1</sup>(mod p)
+
 x≡a<sup>p−2</sup>(mod p)
 
 <u>再利用快速幂计算</u>
+
