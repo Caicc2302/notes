@@ -97,4 +97,10 @@ dp[j]=\max(dp[j],dp[j-w]+v)
 
 <img width="145" height="20" alt="image" src="https://github.com/user-attachments/assets/bdac55c3-a29f-4148-b2e1-f2e3f3040cd1" />
 
-找到一个数x，使得a乘以x后，除以p的余数是 1
+a模p的乘法逆元定义为：找到一个数x，使得a乘以x后，除以p的余数是 1
+
+x为a在模p意义下的乘法逆元
+
+可以与倒数关联。3*1/3=1，互为倒数
+
+而a*x在mod p意义下=1且互质，则x为乘法逆元
