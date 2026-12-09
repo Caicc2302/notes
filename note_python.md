@@ -123,3 +123,6 @@ x≡a<sup>p−2</sup>(mod p)
 
 <u>再利用快速幂计算</u>
 
+p=ki+r
+
+递推公式：inv[i]=(p-k)*inv[r] mod p
