@@ -94,3 +94,7 @@ dp[j]=\max(dp[j],dp[j-w]+v)
 - dp[j]：不拿当前物品。
 - dp[j-w]+v：拿一个当前物品。
 - max()：选择价值更大的方案。
+
+<img width="145" height="20" alt="image" src="https://github.com/user-attachments/assets/bdac55c3-a29f-4148-b2e1-f2e3f3040cd1" />
+
+找到一个数x，使得a乘以x后，除以p的余数是 1
