@@ -126,3 +126,6 @@ x≡a<sup>p−2</sup>(mod p)
 p=ki+r
 
 递推公式：inv[i]=(p-k)*inv[r] mod p
+
+**sys库**
+
