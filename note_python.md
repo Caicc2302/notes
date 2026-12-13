@@ -136,3 +136,7 @@ p=ki+r
 D<sub>0</sub>=1  D<sub>1</sub>=0  D<sub>2</sub>=1
 
 D<sub>n</sub>=(n-1)(D<sub>n-1</sub>+D<sub>n-2</sub>)
+
+D<sub>n</sub>n个项，任意选择第a项，放到b的位置上，b拎出来，有两种放置：放在a上时，a和b看作互换，剩下D<sub>n-2</sub>;除去放在b上的a，即已固定b位置和数字a，把b放在a和b以外的位置上，有D<sub>n-1</sub>种。
+
+
