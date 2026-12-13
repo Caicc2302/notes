@@ -131,3 +131,8 @@ p=ki+r
 
 **sys库**
 
+**错位排列**
+
+D<sub>0</sub>=1  D<sub>1</sub>=0  D<sub>2</sub>=1
+
+D<sub>n</sub>=(n-1)(D<sub>n-1</sub>+D<sub>n-2</sub>)
