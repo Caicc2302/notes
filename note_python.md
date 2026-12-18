@@ -139,4 +139,20 @@ D<sub>n</sub>=(n-1)(D<sub>n-1</sub>+D<sub>n-2</sub>)
 
 D<sub>n</sub>n个项，任意选择第a项，放到b的位置上，b拎出来，有两种放置：放在a上时，a和b看作互换，剩下D<sub>n-2</sub>;除去放在b上的a，即已固定b位置和数字a，把b放在a和b以外的位置上，有D<sub>n-1</sub>种。
 
+**裴蜀定理**
+
+gcd( )	求最大公约数
+
+对于任意两个整数a,b，如果gcd(a,b)=d，那么一定存在整数x,y，使得ax+by=d
+
+用于判断ax+by=c,有没有整数解。当a和b的公约数能够整除c时，有整数解
+
+import math
+print(math.gcd(12,18))  # 6
+
+辗转相除法
+def gcd(a,b):
+    while b:
+        a,b=b,a%b
+    return a
 
